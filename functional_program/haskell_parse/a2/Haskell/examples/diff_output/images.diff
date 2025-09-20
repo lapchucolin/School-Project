@@ -1,0 +1,24 @@
+diff --git a/examples/expected_output/images.html b/examples/output/images.html
+index 1e9c518..20dd86f 100644
+--- a/examples/expected_output/images.html
++++ b/examples/output/images.html
+@@ -1,13 +1,13 @@
+ <!DOCTYPE html>
+ <html lang="en">
+-
+ <head>
+-    <meta charset="UTF-8">
+-    <title>Test</title>
++<meta charset="UTF-8">
++<title>Test</title>
+ </head>
+-
+ <body>
+-    <p><img src="image.png" alt="Alt Text" title="Caption Text"></p>
+-</body>
+ 
++<p><img src="image.png" alt="Alt Text" title="Caption Text"></p>
++
++</body>
+ </html>
++

@@ -1,0 +1,30 @@
+diff --git a/examples/expected_output/blockquotes.html b/examples/output/blockquotes.html
+index 02666f2..029b9df 100644
+--- a/examples/expected_output/blockquotes.html
++++ b/examples/output/blockquotes.html
+@@ -1,16 +1,16 @@
+ <!DOCTYPE html>
+ <html lang="en">
+-
+ <head>
+-    <meta charset="UTF-8">
+-    <title>Test</title>
++<meta charset="UTF-8">
++<title>Test</title>
+ </head>
+-
+ <body>
+-    <blockquote>
+-        <p>This is a block quote.</p>
+-        <p>It can <strong>span</strong> multiple lines.</p>
+-    </blockquote>
+-</body>
+ 
++<blockquote>
++<p>This is a block quote.</p>
++<p>It can <strong>span</strong>multiple lines.</p>
++</blockquote>
++
++</body>
+ </html>
++
